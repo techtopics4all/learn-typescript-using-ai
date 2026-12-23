@@ -1,0 +1,13 @@
+{
+  "name": "learn-typescript-using-ai",
+  "version": "1.0.0",
+  "description": "Code, challenge solutions and prompts from the video Learn TypeScript Using AI",
+  "type": "module",
+  "scripts": {
+    "check": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "typescript": "^7.1.2"
+  }
+}
